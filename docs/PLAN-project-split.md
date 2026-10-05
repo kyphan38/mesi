@@ -1,4 +1,4 @@
-# mesi và việc tách project — **không phải làm gì**
+# mesi và việc tách project - **không phải làm gì**
 
 Trạng thái: **đã đúng chuẩn sẵn** (kiểm tra 2026-09-02)
 
@@ -15,7 +15,7 @@ Tài liệu này tồn tại vì hai lý do:
 
 ---
 
-## 2. Quy ước tên — mesi là cái quyết định format
+## 2. Quy ước tên - mesi là cái quyết định format
 
 Bốn app dùng chung một format:
 
@@ -47,8 +47,8 @@ Chọn cái thứ hai. Tên hơi thừa một chút, nhưng nhất quán và kh�
 
 | Mục | Giá trị |
 | --- | --- |
-| Project | `kyphan38-mesi-app` — **riêng, không chung với ai** |
-| Database | `(default)` — `firebase-client.ts:59,68` không truyền database id |
+| Project | `kyphan38-mesi-app` - **riêng, không chung với ai** |
+| Database | `(default)` - `firebase-client.ts:59,68` không truyền database id |
 | Dữ liệu | `users/{uid}/{profile,meals,ingredients}/{docId}` |
 | Auth | Google popup, allowlist ở 3 lớp (client / API route / edge middleware) |
 | Storage | **không dùng** (có biến env bucket nhưng không gọi SDK bao giờ) |
@@ -90,7 +90,7 @@ Không cái nào liên quan tới migrate. Chỉ là chỗ chưa gọn.
       Chưa cần làm ngay, nhưng nên biết: mọi thay đổi ở mesi hiện chỉ được chặn
       bởi `next build` (nó có bắt lỗi TypeScript).
 - [ ] **`NEXT_PUBLIC_FIREBASE_STORAGE_BUCKET` chưa dùng đến.** Cứ để đó cũng
-      được — mai này dùng Storage thì có sẵn.
+      được - mai này dùng Storage thì có sẵn.
 
 ---
 
